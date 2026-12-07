@@ -6,7 +6,7 @@
 ##############################################################
 
 #TODO: Fill up the contents below in order to reference your assignment 3 git contents
-AESD_ASSIGNMENTS_VERSION = 364063b6625fcf74dc12e440d279120a9d110116
+AESD_ASSIGNMENTS_VERSION = a60d307746ad5d2e035c42c7aca504c6cf4bab8a
 
 # Note: Be sure to reference the *ssh* repository URL here (not https) to work properly
 # with ssh keys and the automated build/test system.
